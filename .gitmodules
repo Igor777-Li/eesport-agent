@@ -1,0 +1,4 @@
+[submodule "MaxKB"]
+	path = MaxKB
+	url = https://github.com/Igor777-Li/MaxKB.git
+	branch = v2
